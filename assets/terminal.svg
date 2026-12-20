@@ -1,0 +1,76 @@
+<svg width="900" height="310" viewBox="0 0 900 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="termBorder" x1="0" y1="0" x2="900" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="logo4t" x1="40" y1="90" x2="210" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .cursor { animation: blink 1.1s infinite; }
+    .mono { font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', ui-monospace, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- Window Shell -->
+  <rect x="1" y="1" width="898" height="308" rx="14" fill="#0D1117" stroke="url(#termBorder)" stroke-width="1.3"/>
+  <!-- Titlebar -->
+  <path d="M 1 15 C 1 7.268 7.268 1 15 1 H 885 C 892.732 1 899 7.268 899 15 V 38 H 1 V 15 Z" fill="#161B22"/>
+  <line x1="1" y1="38" x2="899" y2="38" stroke="#262E3B" stroke-width="1"/>
+
+  <!-- Traffic Lights -->
+  <circle cx="24" cy="19.5" r="5.5" fill="#FF5F56"/>
+  <circle cx="44" cy="19.5" r="5.5" fill="#FFBD2E"/>
+  <circle cx="64" cy="19.5" r="5.5" fill="#27C93F"/>
+  <text x="450" y="23.5" text-anchor="middle" fill="#8B949E" font-size="12" font-weight="500" class="mono">tung@4t-lab: ~/profile — zsh</text>
+
+  <!-- Command Line -->
+  <text x="28" y="68" font-size="13.5" class="mono">
+    <tspan fill="#10B981" font-weight="700">tung@4t-lab</tspan><tspan fill="#64748B">:</tspan><tspan fill="#38BDF8" font-weight="700">~</tspan><tspan fill="#94A3B8">$ </tspan><tspan fill="#E2E8F0">neofetch --engineer</tspan>
+  </text>
+
+  <!-- Left Panel: Geometric 4T Emblem -->
+  <g transform="translate(36, 94)">
+    <rect x="0" y="0" width="172" height="172" rx="14" fill="#111827" stroke="#1E293B" stroke-width="1.2"/>
+    <path d="M 28 32 H 144 M 28 140 H 144" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1"/>
+    <!-- Stylized 4T -->
+    <text x="86" y="106" text-anchor="middle" fill="url(#logo4t)" font-size="68" font-weight="800" letter-spacing="-2" class="mono">4T</text>
+    <text x="86" y="130" text-anchor="middle" fill="#94A3B8" font-size="10.5" letter-spacing="2.4" class="mono">FULLSTACK · AI</text>
+    <!-- Color Swatches (Neofetch signature) -->
+    <rect x="26" y="148" width="18" height="8" rx="2" fill="#38BDF8"/>
+    <rect x="48" y="148" width="18" height="8" rx="2" fill="#818CF8"/>
+    <rect x="70" y="148" width="18" height="8" rx="2" fill="#A855F7"/>
+    <rect x="92" y="148" width="18" height="8" rx="2" fill="#EC4899"/>
+    <rect x="114" y="148" width="18" height="8" rx="2" fill="#10B981"/>
+    <rect x="136" y="148" width="12" height="8" rx="2" fill="#F59E0B"/>
+  </g>
+
+  <!-- Right Panel: Specs -->
+  <g transform="translate(238, 108)" font-size="13" class="mono">
+    <text x="0" y="0" fill="#38BDF8" font-weight="700">ThanhTung0401</text>
+    <text x="108" y="0" fill="#64748B">@</text>
+    <text x="120" y="0" fill="#C084FC" font-weight="700">software-engineering</text>
+    <line x1="0" y1="11" x2="620" y2="11" stroke="#1E293B" stroke-width="1.2"/>
+
+    <text x="0" y="34"><tspan fill="#38BDF8" font-weight="700">Role</tspan><tspan fill="#475569"> ....... </tspan><tspan fill="#E2E8F0">IT Software Engineering Student · .NET Fullstack &amp; AI</tspan></text>
+    <text x="0" y="58"><tspan fill="#38BDF8" font-weight="700">Backend</tspan><tspan fill="#475569"> .... </tspan><tspan fill="#E2E8F0">.NET 10 (C#) · Node.js · NestJS · FastAPI · REST/GraphQL</tspan></text>
+    <text x="0" y="82"><tspan fill="#38BDF8" font-weight="700">Frontend</tspan><tspan fill="#475569"> ... </tspan><tspan fill="#E2E8F0">Next.js 15 · React · TypeScript · Vite · Tailwind CSS</tspan></text>
+    <text x="0" y="106"><tspan fill="#A855F7" font-weight="700">AI &amp; Lab</tspan><tspan fill="#475569"> ... </tspan><tspan fill="#E2E8F0">RAG Pipelines · Multi-Agent Orchestration · Gemini / LLMs</tspan></text>
+    <text x="0" y="130"><tspan fill="#A855F7" font-weight="700">Infra</tspan><tspan fill="#475569"> ...... </tspan><tspan fill="#E2E8F0">Docker · PostgreSQL · Supabase · Linux Homelab · Tailscale</tspan></text>
+    <text x="0" y="154"><tspan fill="#10B981" font-weight="700">Shipping</tspan><tspan fill="#475569"> ... </tspan><tspan fill="#F8FAFC">SportLead SaaS · GearGo Webapp · 4T AI Mission Control</tspan></text>
+  </g>
+
+  <!-- Bottom Prompt with Blinking Cursor -->
+  <text x="28" y="292" font-size="13" class="mono">
+    <tspan fill="#10B981" font-weight="700">tung@4t-lab</tspan><tspan fill="#64748B">:</tspan><tspan fill="#38BDF8" font-weight="700">~</tspan><tspan fill="#94A3B8">$ </tspan>
+  </text>
+  <rect class="cursor" x="148" y="280" width="8" height="15" rx="1" fill="#38BDF8"/>
+</svg>
