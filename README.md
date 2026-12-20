@@ -12,8 +12,8 @@
 
 <!-- QUICK LINKS & STATUS -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/t%C3%B9ng-tr%E1%BA%A7n-t%C3%B4-thanh-7661273a5/">
-    <img src="https://img.shields.io/badge/LinkedIn-ThanhTung0401-0F172A?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=090D16" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/thanhtung0401/">
+    <img src="https://img.shields.io/badge/LinkedIn-thanhtung0401-0F172A?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=090D16" alt="LinkedIn" />
   </a>
   <a href="mailto:tungtrantothanh2k6@gmail.com">
     <img src="https://img.shields.io/badge/Email-tungtrantothanh2k6%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=090D16" alt="Email" />
